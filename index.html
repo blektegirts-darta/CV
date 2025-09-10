@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>H5P — CV uzdevums v2 (GitHub Pages)</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/styles/h5p.css">
+</head>
+<body style="margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f6f7f9">
+  <div style="max-width:1200px;margin:2rem auto;padding:1rem;background:#fff;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.08)">
+    <div id="h5p-container" style="min-height:520px"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/main.bundle.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const el = document.getElementById('h5p-container');
+      const options = {
+        h5pJsonPath: './h5p',
+        frameJs: 'https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/frame.bundle.js',
+        frameCss: 'https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/styles/h5p.css'
+      };
+      new H5PStandalone.H5P(el, options);
+    });
+  </script>
+</body>
+</html>
